@@ -141,6 +141,7 @@ const BASE_METHODS = [
   "node.rename",
   "node.list",
   "node.describe",
+  "node.pluginSurface.refresh",
   "node.pending.drain",
   "node.pending.enqueue",
   "node.invoke",
